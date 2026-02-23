@@ -1,0 +1,33 @@
+﻿@model userform.Models.UserModel
+
+<h2>User Form</h2>
+
+<form method="post">
+
+    Name:
+    <input type="text" name="Name" />
+    <br /><br />
+
+    Email:
+    <input type="email" name="Email" />
+    <br /><br />
+
+    Age:
+    <input type="number" name="Age" />
+    <br /><br />
+
+    <input type="submit" value="Submit" />
+
+</form>
+
+
+@if (ViewBag.Name != null)
+{
+<h3>Submitted Data:</h3>
+
+<p>Name: @ViewBag.Name</p>
+
+<p>Email: @ViewBag.Email</p>
+
+<p>Age: @ViewBag.Age</p>
+}
